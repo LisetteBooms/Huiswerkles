@@ -1,0 +1,32 @@
+div, img, table, form{
+   background-color: bisque;
+   place-items: center;
+}
+
+div, img, table, form, header{
+   padding-left: 10px;
+   padding-right: 10px;}
+body{background-color: beige;}
+ul{color: burlywood;
+text-decoration: solid;}
+li{display: inline-block;
+height: 20 px;
+width: 30 px;
+padding: 12px;
+text-align: center;
+background-color: burlywood;
+}
+li :hover{
+   background-color: wheat; 
+}
+ul :hover{
+   background-color: wheat; 
+}
+a{color: black
+}
+input[type="text"], input[type="email"], textarea, select, button{display: block;margin: 15px 0px;
+width: 400px;box-sizing: border-box;
+border-radius: 4px;
+}
+textarea{height: 100px;padding: 5px 4px;}
+button :hover{background-color: burlywood}
